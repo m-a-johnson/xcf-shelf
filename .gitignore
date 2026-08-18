@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# OpenXcom saves and this tool's backups — never commit game state.
+# Saves are large, churn constantly, and contain nothing useful to anyone else.
+*.sav
+*.asav
+xcf_shelf_backups/
+test_saves/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
